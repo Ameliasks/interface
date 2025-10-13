@@ -24,10 +24,10 @@ function closeFn() {
 
 const toggleButton = document.querySelector("toggleButton");
 
-function playMusic() {
-  var music = document.getElementById("main-remix-1");
-  music.play();
-}
+// function playMusic() {
+//   var music = document.getElementById("main-remix-1");
+//   music.play();
+// }
 
 function togglePlayPause() {
   //START/STOP button plays and pauses music
@@ -36,6 +36,7 @@ function togglePlayPause() {
   let rotationToggle = document.getElementById("change");
   var myAudio = document.getElementById("main-remix-1");
   if (myAudio.paused) {
+    myAudio.loop = true;
     myAudio.play();
     // rotationToggle.classList.add("rotate");
     rotationToggle.style.animationPlayState = "running";
@@ -136,7 +137,6 @@ if (currentHour < 8) {
   timeColorChange.style.color = "#d58056";
 
   songChange.src = "audio/TRACK_REMIX_2.wav";
-  songChange.play();
 
   ambientChange.src = "audio/ambientOcean.mp3";
 } else if (currentHour >= 16) {
