@@ -137,6 +137,7 @@ if (currentHour < 8) {
   timeColorChange.style.color = "#d58056";
 
   songChange.src = "audio/TRACK_REMIX_2.wav";
+  songChange.loop = true;
 
   ambientChange.src = "audio/ambientOcean.mp3";
 } else if (currentHour >= 16) {
@@ -145,6 +146,7 @@ if (currentHour < 8) {
   timeColorChange.style.color = "#6e9aaf";
 
   songChange.src = "audio/TRACK_REMIX_1.wav";
+  songChange.loop = true;
 
   ambientChange.src = "audio/ambientCity.mp3";
 }
