@@ -50,15 +50,16 @@ function togglePlayPause() {
 
 //button toggles ambient sound on/off
 
-function toggleOnOff() {
-  var ambient = document.getElementById("ambientSound");
-  let base = document.getElementById("main-remix-1");
-  let buttonState = document.getElementById("myDial");
-  let knobState = document.getElementById("myKnob");
+var ambient = document.getElementById("ambientSound");
+let base = document.getElementById("main-remix-1");
+let buttonState = document.getElementById("myDial");
+let knobState = document.getElementById("myKnob");
 
+ambient.volume = 0.6;
+function toggleOnOff() {
   if (ambient.paused) {
     ambient.play();
-    base.volume = 0.3;
+    base.volume = 0.4;
     buttonState.classList.add("dialOn");
     knobState.classList.remove("knob");
     knobState.classList.toggle("knobOn");

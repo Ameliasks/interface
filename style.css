@@ -277,11 +277,10 @@ dialog::backdrop {
   transition: opacity 0.5s;
 }
 
-/* Mouse-over effects */
 .slider:hover {
   width: 75%;
   height: 10px;
-  background: black;
+  background: rgba(0, 0, 0, 0.5);
 }
 
 .slider::-webkit-slider-thumb:hover {
